@@ -14,6 +14,10 @@ A polished Sudoku desktop app built with Python and Tkinter.
 - `app.py` - Tkinter application (UI + game flow)
 - `sudoku_engine/core.py` - puzzle generation, solver, validation utilities
 - `tests/test_core.py` - core engine tests
+- `docs/Group 3 PLC_Python AAT Report Sudoku.pdf` - original project report/documentation
+
+## Documentation
+- [Group 3 PLC Python AAT Report Sudoku](docs/Group%203%20PLC_Python%20AAT%20Report%20Sudoku.pdf)
 
 ## Run
 ```bash
